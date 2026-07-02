@@ -1,5 +1,5 @@
 {
-  "name": "chaibackend",
+  "name": "Backend-Test",
   "version": "1.0.0",
   "description": "a basic app to deploy",
   "main": "index.js",
@@ -10,7 +10,7 @@
     "node",
     "chai"
   ],
-  "author": "hitesh choudhary",
+  "author": "Mohammad Asfin",
   "license": "ISC",
   "dependencies": {
     "dotenv": "^16.3.1",
